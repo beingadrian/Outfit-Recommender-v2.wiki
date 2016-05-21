@@ -80,19 +80,19 @@ let eventType: EventType = EventType.Sports
 * A class is simlar to a blueprint that helps architects build individual objects. We use it to create instances of an object
 * **Instance** — a particular concrete occurence of the class
 
-* i.e. the blueprint of a Car (class), we can build a particular car instance like a Ferarri
+  * i.e. the blueprint of a Car (class), we can build a particular car instance like a Ferarri
 
 * **Properties** — variables or constants that only exist within and are particular to the class
 
-* i.e. the blueprint of a Car (class) states that cars should have the color red and have four wheels
+  * i.e. the blueprint of a Car (class) states that cars should have the color red and have four wheels
 
 * **Instance Methods** — functions that belong to a class
 
-* i.e. the bluprint of a Car (class) has the method `start()`​ to start the car
+  * i.e. the bluprint of a Car (class) has the method `start()`​ to start the car
 
-* **Initializer **— a special method that constructs an instance of the class
+* **Initializer** — a special method that constructs an instance of the class
 
-* i.e. the blueprint of a Car (class) has a special section on how to put the car together
+  * i.e. the blueprint of a Car (class) has a special section on how to put the car together
 
 ```swift
 enum CarType {
